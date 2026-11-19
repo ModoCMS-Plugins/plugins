@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "updated": "2026-11-19",
+  "plugins": [
+    {
+      "id": "modo-watermark",
+      "name": "Modo Watermark",
+      "version": "1.1.0",
+      "summary": {
+        "pl": "Znak wodny na zdjęciach (treści, Modo Gallery, pola niestandardowe, carousel, lightbox) rysowany w przeglądarce — pliki pozostają nietknięte.",
+        "en": "Watermark on images (content, Modo Gallery, custom fields, carousel, lightbox) drawn in the browser — files stay untouched."
+      },
+      "author": "multicolor-rgb",
+      "author_url": "https://ko-fi.com/multicolorplugins",
+      "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-watermark",
+      "license": "MIT",
+      "languages": ["pl", "en"],
+      "tags": ["watermark", "images", "gallery", "custom-fields"],
+      "requires": {
+        "php": ">=8.0",
+        "modo": ">=1.0"
+      },
+      "download": {
+        "url": "https://github.com/ModoCMS-Plugins/plugin-modo-watermark/archive/refs/heads/main.zip",
+        "type": "zip",
+        "root": "plugin-modo-watermark-main",
+        "target": "plugins/modo-watermark",
+        "entry": "modo-watermark.php",
+        "size": null,
+        "sha256": null
+      },
+      "updated": "2026-11-19"
+    }
+  ]
+}
