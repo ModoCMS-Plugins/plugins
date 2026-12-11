@@ -544,7 +544,7 @@
         {
             "id": "modo-content-scheduler",
             "name": "Modo Content Scheduler",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "summary": {
                 "pl": "Bloki treści wyświetlane tylko w wybranych datach — shortcode, podgląd w panelu i czyszczenie cache.",
                 "en": "Content blocks shown only between selected dates — shortcode, admin preview and cache purge."
