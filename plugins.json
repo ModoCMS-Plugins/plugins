@@ -114,6 +114,44 @@
                 "sha256": null
             },
             "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-seo",
+            "name": "Modo SEO",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Audyt SEO treści, meta robots, Twitter Cards i schema.org JSON-LD. Bez zewnętrznych usług i CDN.",
+                "en": "Content SEO audit, meta robots, Twitter Cards and schema.org JSON-LD. No external services or CDN."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-seo",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "seo",
+                "meta",
+                "schema",
+                "twitter-cards",
+                "audit"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-seo/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-seo-main",
+                "target": "plugins/modo-seo",
+                "entry": "modo-seo.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
         }
     ]
 }
