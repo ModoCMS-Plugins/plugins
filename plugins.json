@@ -630,6 +630,142 @@
                 "sha256": null
             },
             "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-share",
+            "name": "Modo Share",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Przyjazne prywatności przyciski udostępniania — Facebook, X, LinkedIn, WhatsApp, Telegram, e-mail i kopiowanie linku.",
+                "en": "Privacy-friendly share buttons — Facebook, X, LinkedIn, WhatsApp, Telegram, e-mail and copy link."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-share",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "social",
+                "share",
+                "privacy",
+                "shortcodes"
+            ],
+            "credits": [
+                {
+                    "name": "ShareOn",
+                    "author": "risingisland",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-ShareOn",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-share/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-share-main",
+                "target": "plugins/modo-share",
+                "entry": "modo-share.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-accessibility",
+            "name": "Modo Accessibility",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Lokalny widget dostępności — większy tekst, kontrast, skala szarości, podkreślone linki, czytelna czcionka i ograniczenie animacji.",
+                "en": "Local accessibility toolbar — text size, contrast, grayscale, underline, readable font and reduced motion."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-accessibility",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "accessibility",
+                "wcag",
+                "a11y",
+                "contrast",
+                "toolbar"
+            ],
+            "credits": [
+                {
+                    "name": "All in One Accessibility",
+                    "author": "Skynet",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-All_in_One_Accessibility",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-accessibility/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-accessibility-main",
+                "target": "plugins/modo-accessibility",
+                "entry": "modo-accessibility.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-traffic",
+            "name": "Modo Traffic",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Czytelne raporty ruchu z wbudowanej tabeli visits — strony, przeglądarki, systemy i urządzenia.",
+                "en": "Readable traffic reports from the built-in visits table — pages, browsers, systems and devices."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-traffic",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "analytics",
+                "traffic",
+                "statistics",
+                "privacy"
+            ],
+            "credits": [
+                {
+                    "name": "TrafficLens",
+                    "author": "risingisland",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-TrafficLens",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-traffic/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-traffic-main",
+                "target": "plugins/modo-traffic",
+                "entry": "modo-traffic.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
         }
     ]
 }
