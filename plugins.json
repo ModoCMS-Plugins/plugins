@@ -76,6 +76,44 @@
                 "sha256": null
             },
             "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-toc",
+            "name": "Modo TOC",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Automatyczny lub ręczny spis treści z nagłówków H2–H4, z unikalnymi anchorami i podświetlaniem aktywnej sekcji.",
+                "en": "Automatic or manual table of contents from H2–H4 headings, with unique anchors and active section highlighting."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-toc",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "content",
+                "navigation",
+                "seo",
+                "toc",
+                "accessibility"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-toc/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-toc-main",
+                "target": "plugins/modo-toc",
+                "entry": "modo-toc.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
         }
     ]
 }
