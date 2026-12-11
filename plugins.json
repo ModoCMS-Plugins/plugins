@@ -305,7 +305,7 @@
         {
             "id": "modo-newsletter",
             "name": "Modo Newsletter",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "summary": {
                 "pl": "Newsletter z podwójnym potwierdzeniem, kampaniami HTML, kolejką wysyłki, eksportem CSV i narzędziami RODO.",
                 "en": "Newsletter with double opt-in, HTML campaigns, delivery queue, CSV export and GDPR tools."
