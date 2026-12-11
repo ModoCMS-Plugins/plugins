@@ -378,6 +378,44 @@
                 "sha256": null
             },
             "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-polls",
+            "name": "Modo Polls",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Ankiety i sondy z wieloma pytaniami, wynikami na żywo, blokadą wielokrotnego głosowania i eksportem CSV.",
+                "en": "Polls and surveys with multiple questions, live results, duplicate protection and CSV export."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-polls",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "polls",
+                "surveys",
+                "feedback",
+                "voting",
+                "csv"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-polls/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-polls-main",
+                "target": "plugins/modo-polls",
+                "entry": "modo-polls.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
         }
     ]
 }
