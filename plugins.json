@@ -113,7 +113,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "SA Toc / Anchors Plugin",
+                    "author": "Shawn Alverson",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-SA-Toc-Anchors-Plugin",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-seo",
@@ -151,7 +159,21 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "MetaRobots",
+                    "author": "Mike Henken",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-MetaRobots",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                },
+                {
+                    "name": "BetterSEO",
+                    "author": "CE Team",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-BetterSEO",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-faq",
@@ -188,7 +210,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "FAQ",
+                    "author": "Martin Vlcek",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-tables",
@@ -225,7 +255,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "GS Tables",
+                    "author": "Rusty Hill",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-GS_Tables",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-events",
@@ -262,7 +300,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "Events Calendar",
+                    "author": "risingisland",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Events_Calendar",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-deepl",
@@ -300,7 +346,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "i18n DeepL Page Translation",
+                    "author": "Astrid Hanssen",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n_DeepL_Page_Translation",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-newsletter",
@@ -339,7 +393,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "Newsletter",
+                    "author": "CE Team",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Newsletter",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-ratings",
@@ -377,7 +439,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "GS Ratings",
+                    "author": "risingisland",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Ratings",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-polls",
@@ -415,7 +485,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "Polling & Questionnaire Surveys",
+                    "author": "risingisland",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Polling_Surveys",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         },
         {
             "id": "modo-click-counter",
@@ -453,7 +531,15 @@
                 "size": null,
                 "sha256": null
             },
-            "updated": "2026-12-11"
+            "updated": "2026-12-11",
+            "credits": [
+                {
+                    "name": "GS Click Counter",
+                    "author": "risingisland",
+                    "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Click_Counter",
+                    "note": "Functional inspiration only; independent implementation for Modo CMS."
+                }
+            ]
         }
     ]
 }
