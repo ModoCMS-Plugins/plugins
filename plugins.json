@@ -634,7 +634,7 @@
         {
             "id": "modo-share",
             "name": "Modo Share",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "summary": {
                 "pl": "Przyjazne prywatności przyciski udostępniania — Facebook, X, LinkedIn, WhatsApp, Telegram, e-mail i kopiowanie linku.",
                 "en": "Privacy-friendly share buttons — Facebook, X, LinkedIn, WhatsApp, Telegram, e-mail and copy link."
