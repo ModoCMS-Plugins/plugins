@@ -340,6 +340,44 @@
                 "sha256": null
             },
             "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-ratings",
+            "name": "Modo Ratings",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Gwiazdki, kciuki i oceny plus/minus dla stron, wpisów i dowolnych elementów — głosowanie gości, ochrona przed duplikatami i AggregateRating.",
+                "en": "Stars, thumbs and plus/minus ratings for pages, posts and custom elements — guest voting, duplicate protection and AggregateRating."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-ratings",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "ratings",
+                "reviews",
+                "stars",
+                "feedback",
+                "schema"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-ratings/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-ratings-main",
+                "target": "plugins/modo-ratings",
+                "entry": "modo-ratings.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
         }
     ]
 }
