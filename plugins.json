@@ -226,6 +226,81 @@
                 "sha256": null
             },
             "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-events",
+            "name": "Modo Events",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Kalendarz wydarzeń z listą, siatką i widokiem miesięcznym, cyklicznością, kategoriami, eksportem ICS i danymi JSON-LD.",
+                "en": "Events calendar with list, grid and month views, recurrence, categories, ICS export and JSON-LD."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-events",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "events",
+                "calendar",
+                "ics",
+                "schema"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-events/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-events-main",
+                "target": "plugins/modo-events",
+                "entry": "modo-events.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-deepl",
+            "name": "Modo DeepL",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Tłumaczenia stron i wpisów przez DeepL API — nowe wersje robocze, kolejka zadań i bezpieczne zarządzanie kluczem.",
+                "en": "Translate pages and posts with the DeepL API — new drafts, a job queue and safe API-key handling."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-deepl",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "translation",
+                "deepl",
+                "multilingual",
+                "i18n",
+                "automation"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-deepl/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-deepl-main",
+                "target": "plugins/modo-deepl",
+                "entry": "modo-deepl.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
         }
     ]
 }
