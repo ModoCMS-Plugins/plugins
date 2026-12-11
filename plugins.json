@@ -1,35 +1,81 @@
 {
-  "schema": 1,
-  "updated": "2026-11-19",
-  "plugins": [
-    {
-      "id": "modo-watermark",
-      "name": "Modo Watermark",
-      "version": "1.1.0",
-      "summary": {
-        "pl": "Znak wodny na zdjęciach (treści, Modo Gallery, pola niestandardowe, carousel, lightbox) rysowany w przeglądarce — pliki pozostają nietknięte.",
-        "en": "Watermark on images (content, Modo Gallery, custom fields, carousel, lightbox) drawn in the browser — files stay untouched."
-      },
-      "author": "multicolor-rgb",
-      "author_url": "https://ko-fi.com/multicolorplugins",
-      "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-watermark",
-      "license": "MIT",
-      "languages": ["pl", "en"],
-      "tags": ["watermark", "images", "gallery", "custom-fields"],
-      "requires": {
-        "php": ">=8.0",
-        "modo": ">=1.0"
-      },
-      "download": {
-        "url": "https://github.com/ModoCMS-Plugins/plugin-modo-watermark/archive/refs/heads/main.zip",
-        "type": "zip",
-        "root": "plugin-modo-watermark-main",
-        "target": "plugins/modo-watermark",
-        "entry": "modo-watermark.php",
-        "size": null,
-        "sha256": null
-      },
-      "updated": "2026-11-19"
-    }
-  ]
+    "schema": 1,
+    "updated": "2026-12-11",
+    "plugins": [
+        {
+            "id": "modo-watermark",
+            "name": "Modo Watermark",
+            "version": "1.1.0",
+            "summary": {
+                "pl": "Znak wodny na zdjęciach (treści, Modo Gallery, pola niestandardowe, carousel, lightbox) rysowany w przeglądarce — pliki pozostają nietknięte.",
+                "en": "Watermark on images (content, Modo Gallery, custom fields, carousel, lightbox) drawn in the browser — files stay untouched."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-watermark",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "watermark",
+                "images",
+                "gallery",
+                "custom-fields"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=1.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-watermark/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-watermark-main",
+                "target": "plugins/modo-watermark",
+                "entry": "modo-watermark.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-11-19"
+        },
+        {
+            "id": "modo-comments",
+            "name": "Modo Comments",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Komentarze do wpisów i stron: odpowiedzi w wątkach, moderacja, captcha, powiadomienia e-mail, antyspam i narzędzia prywatności.",
+                "en": "Comments for posts and pages: threaded replies, moderation, captcha, e-mail notifications, anti-spam and privacy tools."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-comments",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "comments",
+                "moderation",
+                "captcha",
+                "spam",
+                "discussion"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-comments/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-comments-main",
+                "target": "plugins/modo-comments",
+                "entry": "modo-comments.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
+        }
+    ]
 }
