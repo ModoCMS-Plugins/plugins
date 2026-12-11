@@ -725,7 +725,7 @@
         {
             "id": "modo-traffic",
             "name": "Modo Traffic",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "summary": {
                 "pl": "Czytelne raporty ruchu z wbudowanej tabeli visits — strony, przeglądarki, systemy i urządzenia.",
                 "en": "Readable traffic reports from the built-in visits table — pages, browsers, systems and devices."
