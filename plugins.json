@@ -42,10 +42,10 @@
         {
             "id": "modo-comments",
             "name": "Modo Comments",
-            "version": "1.1.0",
+            "version": "1.2.0",
             "summary": {
-                "pl": "Komentarze do wpisów i stron: odpowiedzi w wątkach, moderacja, bezpieczna wbudowana captcha obrazkowa (GD, fallback matematyczny), powiadomienia e-mail, antyspam i narzędzia prywatności.",
-                "en": "Comments for posts and pages: threaded replies, moderation, a secure built-in image captcha (GD, math fallback), e-mail notifications, anti-spam and privacy tools."
+                "pl": "Komentarze do wpisów i stron: odpowiedzi w wątkach, moderacja, bezpieczna wbudowana captcha obrazkowa (GD, fallback matematyczny), opcjonalna akceptacja polityki prywatności, powiadomienia e-mail, antyspam i narzędzia prywatności.",
+                "en": "Comments for posts and pages: threaded replies, moderation, a secure built-in image captcha (GD, math fallback), optional privacy policy acceptance, e-mail notifications, anti-spam and privacy tools."
             },
             "author": "multicolor-rgb",
             "author_url": "https://ko-fi.com/multicolorplugins",
