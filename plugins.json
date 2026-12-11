@@ -152,6 +152,80 @@
                 "sha256": null
             },
             "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-faq",
+            "name": "Modo FAQ",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Zestawy pytań i odpowiedzi z dostępnym renderowaniem <details>/<summary>, shortcode'ami, JSON-LD FAQPage oraz importem i eksportem JSON.",
+                "en": "FAQ sets with accessible <details>/<summary> rendering, shortcodes, FAQPage JSON-LD and JSON import/export."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-faq",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "faq",
+                "content",
+                "schema",
+                "accessibility"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-faq/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-faq-main",
+                "target": "plugins/modo-faq",
+                "entry": "modo-faq.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-tables",
+            "name": "Modo Tables",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Semantyczne tabele z nagłówkiem, podpisem, trybem przewijania lub stosu, paskami, obramowaniem i importem/eksportem CSV.",
+                "en": "Semantic tables with header, caption, scroll or stack mode, striping, borders and CSV import/export."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-tables",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "tables",
+                "content",
+                "csv",
+                "accessibility"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-tables/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-tables-main",
+                "target": "plugins/modo-tables",
+                "entry": "modo-tables.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
         }
     ]
 }
