@@ -301,6 +301,45 @@
                 "sha256": null
             },
             "updated": "2026-12-11"
+        },
+        {
+            "id": "modo-newsletter",
+            "name": "Modo Newsletter",
+            "version": "1.0.0",
+            "summary": {
+                "pl": "Newsletter z podwójnym potwierdzeniem, kampaniami HTML, kolejką wysyłki, eksportem CSV i narzędziami RODO.",
+                "en": "Newsletter with double opt-in, HTML campaigns, delivery queue, CSV export and GDPR tools."
+            },
+            "author": "multicolor-rgb",
+            "author_url": "https://ko-fi.com/multicolorplugins",
+            "homepage": "https://github.com/ModoCMS-Plugins/plugin-modo-newsletter",
+            "license": "MIT",
+            "languages": [
+                "pl",
+                "en"
+            ],
+            "tags": [
+                "newsletter",
+                "email",
+                "marketing",
+                "double-opt-in",
+                "gdpr",
+                "campaigns"
+            ],
+            "requires": {
+                "php": ">=8.0",
+                "modo": ">=3.0"
+            },
+            "download": {
+                "url": "https://github.com/ModoCMS-Plugins/plugin-modo-newsletter/archive/refs/heads/main.zip",
+                "type": "zip",
+                "root": "plugin-modo-newsletter-main",
+                "target": "plugins/modo-newsletter",
+                "entry": "modo-newsletter.php",
+                "size": null,
+                "sha256": null
+            },
+            "updated": "2026-12-11"
         }
     ]
 }
